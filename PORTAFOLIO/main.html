@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Portafolio - Presentación</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <header class="header">
+                <div class="brand">
+                    <div class="logo" aria-hidden="false">
+                        <img src="img/v-dev-logo.svg" alt="Logo de desarrollador web" />
+                    </div>
+
+                    <div>
+                        <div>Nombre Apellido</div>
+                        <div class="badge">Desarrollador Web · Diseñador</div>
+                    </div>
+                </div>
+                <nav class="row">
+                    <a href="#about" class="badge">Acerca</a>
+                    <a href="#portfolio" class="badge">Portafolio</a>
+                    <a href="#contact" class="badge">Contacto</a>
+                </nav>
+            </header>
+
+            <main>
+                <section id="about" class="hero">
+                    <div class="card about-me">
+                        <h1>Holaa!! soy Valeria Venegas</h1>
+                        <p class="lead">Soy estudiante de la Facultad de Informática de la UAQ, desarrolladora web con interés en construir interfaces accesibles y experiencias de usuario limpias. Me gusta aprender nuevas tecnologías y resolver problemas con código claro y mantenible.</p>
+
+                        <div class="skills">
+                            <div class="skill-category">
+                                <h3>Habilidades duras</h3>
+                                <div class="skill-list">
+                                    <div class="skill">
+                                        <span>HTML / CSS</span>
+                                        <span class="badge">Intermedio</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>JavaScript</span>
+                                        <span class="badge">Básico</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>React</span>
+                                        <span class="badge">Básico</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>Inglés</span>
+                                        <span class="badge">A3</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="skill-category">
+                                <h3>Habilidades blandas</h3>
+                                <div class="skill-list">
+                                    <div class="skill">
+                                        <span>Trabajo en equipo</span>
+                                        <span class="badge">Colaborativo</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>Comunicación</span>
+                                        <span class="badge">Clara</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>Resolución de problemas</span>
+                                        <span class="badge">Analítico</span>
+                                    </div>
+                                    <div class="skill">
+                                        <span>Gestión del tiempo</span>
+                                        <span class="badge">Organizado</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="card">
+                        <div class="avatar"><img src="img/imgVALU.jpg"></div>
+                        <div style="margin-top:1rem">
+                            <div class="row" style="justify-content:space-between;">
+                                <div class="column">
+                                    <strong>Ubicación</strong>
+                                    <span class="lead">Quéretaro, México</span>
+                                </div>
+                                <div class="column">
+                                    <strong>Disponibilidad</strong>
+                                    <span class="lead">Freelance</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </section>
+
+                <section id="portfolio" class="card" style="margin-top:1rem;">
+                    <h2>Portafolio</h2>
+                    <p class="lead">Proyectos personales y escolares representativos. En cada proyecto se indica la tecnología principal y una breve descripción.</p>
+
+                    <div class="projects-grid">
+                        <article class="project card">
+                            <div class="thumb"><img src="img/iconoO.jpg"></div>
+                            <div>
+                                <h4>Calculadora DELTABRAIN</h4>
+                                <p> Calculadora de ecuaciones y derivadas, creada para facilitarle a los estudiantes el cálculo. HTML, CSS, JavaScript.</p>
+                            </div>
+                        </article>
+
+                        <article class="project card">
+                            <div class="thumb"><img src="img/safeAlert.jpg"></div>
+                            <div>
+                                <h4>SAFE ALERT</h4>
+                                <p>App para enviar ubicación, mensaje de sos o llamar a la policia si se siente inseguro/a. AndreoidStudio</p>
+                            </div>
+                        </article>
+
+                        <article class="project card">
+                            <div class="thumb"><img src="img/movieScore.jpg"></div>
+                            <div>
+                                <h4>Movie Score</h4>
+                                <p>Movie Score es una página de reseñas de peliculas, donde los usuarios pueden subir reseñas de sus pelis favoritas. HTML, CSS, JavaScript, PHP</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="contact" class="card" style="margin-top:1rem;">
+                    <h2>Contacto</h2>
+                    <p class="lead">Datos de contacto ficticios para fines del proyecto.</p>
+
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <input id="name" class="input" type="text" placeholder="Nombre" required />
+                        <input id="email" class="input" type="email" placeholder="Correo electrónico" required />
+                        <textarea id="message" class="input" rows="5" placeholder="Mensaje" required></textarea>
+                        <button type="submit" class="button">Enviar mensaje</button>
+                        <div id="formResult" class="lead" aria-live="polite"></div>
+                    </form>
+
+                    <div style="margin-top:1rem;">
+                        <div class="row">
+                            <div class="column">
+                                <strong>Email</strong>
+                                <span class="lead">venegasruizdulcevaleria0@gmail.com</span>
+                            </div>
+                            <div class="column">
+                                <strong>Teléfono</strong>
+                                <span class="lead">442 874 4923</span>
+                            </div>
+                            <div class="column">
+                                 <strong>Instagram</strong>
+                                <span class="lead">@valevengasr</span>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    © 2025 Valeria Venegas · Hecho con HTML, CSS y JavaScript
+                </footer>
+            </main>
+        </div>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
